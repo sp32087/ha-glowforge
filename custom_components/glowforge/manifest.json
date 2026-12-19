@@ -1,0 +1,13 @@
+{
+  "domain": "glowforge",
+  "name": "Glowforge",
+  "codeowners": [
+    "@sp32087"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/sp32087/ha-glowforge",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/sp32087/ha-glowforge/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

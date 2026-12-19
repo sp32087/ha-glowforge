@@ -1,0 +1,94 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Glowforge",
+        "description": "Enter the same email and password you use to sign in at app.glowforge.com.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password",
+      "cannot_connect": "Could not reach Glowforge's servers",
+      "no_machines": "No machines were found on this account",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This account is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Idle poll interval (seconds)",
+          "active_scan_interval": "Active poll interval (seconds)"
+        },
+        "description": "Idle interval applies when the machine is just sitting there (ready/offline). Active interval kicks in automatically whenever anything is happening - waiting for the button, printing, centering, etc."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "ready": "Ready",
+          "busy": "Busy",
+          "offline": "Offline",
+          "connecting": "Connecting",
+          "lid_open": "Lid Open",
+          "fault": "Fault",
+          "unknown": "Unknown",
+          "waiting_for_button": "Waiting for Button",
+          "scanning": "Scanning",
+          "centering": "Centering",
+          "focusing": "Focusing",
+          "starting": "Starting",
+          "running": "Running",
+          "finishing": "Finishing",
+          "canceling": "Canceling",
+          "finished": "Finished",
+          "cancelled": "Cancelled",
+          "cooling_down": "Cooling Down",
+          "failed": "Failed",
+          "expired": "Expired",
+          "pausing": "Pausing",
+          "paused": "Paused",
+          "paused_cooling": "Paused (Cooling)",
+          "paused_obstacle": "Paused (Obstacle)",
+          "paused_fan_fault": "Paused (Fan Fault)",
+          "paused_overheated": "Paused (Overheated)",
+          "calibrating": "Calibrating",
+          "wifi_setup": "Wi-Fi Setup",
+          "updating": "Updating"
+        }
+      },
+      "current_job": { "name": "Current job" },
+      "progress": { "name": "Progress" },
+      "time_remaining": { "name": "Time remaining" },
+      "estimated_finish": { "name": "Estimated finish" },
+      "material": { "name": "Material" },
+      "started_by": { "name": "Started by" }
+    },
+    "binary_sensor": {
+      "online": { "name": "Online" },
+      "lid_open": { "name": "Lid" },
+      "waiting_for_button": { "name": "Waiting for button press" },
+      "printing": { "name": "Printing" },
+      "problem": { "name": "Problem" }
+    },
+    "camera": {
+      "lid_camera": { "name": "Lid camera" }
+    },
+    "button": {
+      "cancel_print": { "name": "Cancel print" }
+    },
+    "switch": {
+      "air_filter": { "name": "External air filter" }
+    }
+  }
+}
